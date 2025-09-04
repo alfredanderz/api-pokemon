@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pokemon Navigator</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body class="bg-warning">
+
+  <div class="container my-4 p-4 bg-white border border-danger rounded shadow">
+    <h1 class="text-center mb-4 text-danger">Pokemon Navigator</h1>
+    <h4 class="text-center mb-4 text-black">brandon hernandez 10b</h4>
+
+    <div class="card mx-auto border border-danger" style="max-width: 400px;">
+      <img id="pokemon-image" src="" class="card-img-top" alt="Pokemon Image" />
+      <div class="card-body text-center">
+        <h3 id="pokemon-name" class="card-title text-capitalize text-danger"></h3>
+        <p>ID: <span id="pokemon-id"></span></p>
+        <p>Tipos: <span id="pokemon-types"></span></p>
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-between mt-4" style="max-width: 400px; margin: 0 auto;">
+      <button id="prev-btn" class="btn btn-danger">Anterior</button>
+      <button id="next-btn" class="btn btn-warning text-black fw-bold">Siguiente</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
